@@ -4,14 +4,14 @@
 #
 # Iñaki Larrañaga Murgoitio <dooteo@zundan.com>, 2008, 2009, 2010, 2011, 2012, 2013.
 # Iñaki Larrañaga Murgoitio <dooteo@zundan.com>, 2014, 2015, 2016.
-# Asier Sarasua Garmendia  <asiersarasua@ni.eus>, 2019, 2020, 2023.
+# Asier Saratsua Garmendia  <asiersarasua@ni.eus>, 2019, 2020, 2023, 2026.
 #
 msgid ""
 msgstr "Project-Id-Version: gnome-robots master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-robots/issues\n"
-"POT-Creation-Date: 2023-01-25 19:23+0000\n"
-"PO-Revision-Date: 2023-02-12 10:00+0100\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-robots/issues/\n"
+"POT-Creation-Date: 2026-10-06 21:02+0000\n"
+"PO-Revision-Date: 2026-12-27 10:00+0100\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -19,43 +19,28 @@ msgstr "Project-Id-Version: gnome-robots master\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: data/app-menu.ui:7 src/application.vala:104
-msgid "_New Game"
-msgstr "_Joko berria"
-
-#: data/app-menu.ui:11
-msgid "_Scores"
-msgstr "_Puntuazioak"
-
-#: data/app-menu.ui:17
-msgid "_Preferences"
-msgstr "_Hobespenak"
-
-#: data/app-menu.ui:21
-msgid "_Help"
-msgstr "_Laguntza"
-
-#: data/app-menu.ui:25
-msgid "_About Robots"
-msgstr "Robots aplikazioari _buruz"
-
-#: data/org.gnome.Robots.appdata.xml.in:7 data/org.gnome.Robots.desktop.in:3
-#: src/application.vala:40 src/application.vala:151 src/window.vala:42
+#: data/org.gnome.Robots.desktop.in:2 data/org.gnome.Robots.metainfo.xml.in:7
+#: src/application.rs:71 src/application.rs:196 src/window.rs:53
 msgid "Robots"
 msgstr "Robotak"
 
-#: data/org.gnome.Robots.appdata.xml.in:8 data/org.gnome.Robots.desktop.in:4
+#: data/org.gnome.Robots.desktop.in:3 data/org.gnome.Robots.metainfo.xml.in:8
 msgid "Avoid the robots and make them crash into each other"
 msgstr "Saihestu robotak, eta robotei elkarrekin talka eginarazi"
 
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Robots.desktop.in:5
+msgid "game;arcade;teleport;"
+msgstr "jokoa;arkade;aldendu;"
+
 #. Translators: "It is the distant future: the year 2000" is a reference to Flight of the Conchords, see https://www.youtube.com/watch?v=2IPAOxrH7Ro
-#: data/org.gnome.Robots.appdata.xml.in:11
+#: data/org.gnome.Robots.metainfo.xml.in:11
 msgid ""
 "It is the distant future: the year 2000. Evil robots are trying to kill you. "
 "Avoid the robots or face certain death."
 msgstr "Etorkizun urrun bat da, 2000. urtea. Robot gaiztoak zu hiltzen saiatzen ari dira. Saihestu robotak edo besarkatu heriotza."
 
-#: data/org.gnome.Robots.appdata.xml.in:15
+#: data/org.gnome.Robots.metainfo.xml.in:15
 msgid ""
 "Fortunately, the robots are extremely stupid and will always move directly "
 "towards you. Trick them into colliding into each other, resulting in their "
@@ -64,344 +49,410 @@ msgid ""
 "device."
 msgstr "Zorionez, robotak mozolo xamarrak dira, eta zuzenean zuregana mugitzen dira. Jo iezaiezu adarra robotak elkarren artean, edo sortzen duten zakarren aurka,  talka egin eta horrela haiek suntsitzeko. Zure burua babesteko zakarrak lekuz alda ditzakezu, edo segurtasunez ihes egin telegarraiatzailea erabiliz."
 
-#: data/org.gnome.Robots.appdata.xml.in:22
+#: data/org.gnome.Robots.metainfo.xml.in:22
 msgid ""
 "Your supply of safe teleports is limited, and once you run out, "
 "teleportation could land you right next to a robot, who will kill you. "
 "Survive for as long as possible!"
 msgstr "Telegarraiatzaileak eskaintzen duen babesa mugatua da. Behin gailu horretan sartutakoan, batek daki non agertuko zaren. Agian, robot baten alboan eta honek bertan hilko zaitu. Iraun bizirik ahalik eta denbora gehien."
 
-#: data/org.gnome.Robots.appdata.xml.in:62
+#: data/org.gnome.Robots.metainfo.xml.in:31
+msgid "A game preview"
+msgstr "Jokoaren aurrebista"
+
+#: data/org.gnome.Robots.metainfo.xml.in:72
+#: data/org.gnome.Robots.metainfo.xml.in:74
 msgid "Andrey Kutejko"
 msgstr "Andrey Kutejko"
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Robots.desktop.in:6
-msgid "game;arcade;teleport;"
-msgstr "jokoa;arkade;aldendu;"
-
 #: data/org.gnome.Robots.gschema.xml:5
-msgid "Show toolbar"
-msgstr "Erakutsi tresna-barra"
-
-#: data/org.gnome.Robots.gschema.xml:6
-msgid "Show toolbar. A standard option for toolbars."
-msgstr "Erakutsi tresna-barra. Tresna-barren aukera estandarra."
-
-#: data/org.gnome.Robots.gschema.xml:10
 msgid "Robot image theme"
 msgstr "Robotaren irudiaren gaia"
 
-#: data/org.gnome.Robots.gschema.xml:11
+#: data/org.gnome.Robots.gschema.xml:6
 msgid "Robot image theme. The theme of the images to use for the robots."
 msgstr "Robotaren irudiaren gaia. Robotetan erabili beharreko irudien gaia."
 
-#: data/org.gnome.Robots.gschema.xml:15
+#: data/org.gnome.Robots.gschema.xml:10
 msgid "Background color"
 msgstr "Atzeko planoaren kolorea"
 
-#: data/org.gnome.Robots.gschema.xml:16
+#: data/org.gnome.Robots.gschema.xml:11
 msgid "Background color. The hex specification of the background color."
 msgstr "Atzeko planoaren kolorea. Atzeko planoaren kolorearen balio hamaseitarra."
 
-#: data/org.gnome.Robots.gschema.xml:20
+#: data/org.gnome.Robots.gschema.xml:15
 msgid "Game type"
 msgstr "Joko mota"
 
-#: data/org.gnome.Robots.gschema.xml:21
+#: data/org.gnome.Robots.gschema.xml:16
 msgid "Game type. The name of the game variation to use."
 msgstr "Joko mota. Erabili beharreko joko-aldaeraren izena."
 
-#: data/org.gnome.Robots.gschema.xml:25
+#: data/org.gnome.Robots.gschema.xml:20
 msgid "Use safe moves"
 msgstr "Erabili mugimendu seguruak"
 
-#: data/org.gnome.Robots.gschema.xml:26
+#: data/org.gnome.Robots.gschema.xml:21
 msgid ""
 "Use safe moves. The safe moves option will help you to avoid being killed "
 "due to a mistake. If you try to make a move that would lead to your death "
 "when there is a safe move available you will not be allowed to proceed."
 msgstr "Erabili mugimendu seguruak. Mugimendu seguruen aukerak errore batengatik ez hiltzen lagunduko dizu. Heriotzara eramango zaituen mugimendu bat egiten saiatzen bazara eta mugimendu seguru bat erabilgarri badago, ezingo duzu aurrera jarraitu."
 
-#: data/org.gnome.Robots.gschema.xml:30
+#: data/org.gnome.Robots.gschema.xml:25
 msgid "Use super safe moves"
 msgstr "Erabili mugimendu seguru-seguruak"
 
-#: data/org.gnome.Robots.gschema.xml:31
+#: data/org.gnome.Robots.gschema.xml:26
 msgid ""
 "Use super safe moves. The player is alerted when there is no safe move and "
 "the only option is to teleport out."
 msgstr "Erabili mugimendu seguru-seguruak. Jokalariari ohartarazi egingo zaio mugimendu segururik ez dagoenean eta aukera bakarra aldentzea denean."
 
-#: data/org.gnome.Robots.gschema.xml:35
+#: data/org.gnome.Robots.gschema.xml:30
 msgid "Enable game sounds"
 msgstr "Gaitu jokoaren soinuak"
 
-#: data/org.gnome.Robots.gschema.xml:36
+#: data/org.gnome.Robots.gschema.xml:31
 msgid "Enable game sounds. Play sounds for various events throughout the game."
 msgstr "Gaitu jokoaren soinuak. Erreproduzitu soinuak jokoko hainbat gertaeretan."
 
-#: data/org.gnome.Robots.gschema.xml:40 src/controls.vala:91
+#: data/org.gnome.Robots.gschema.xml:35 src/controls/controls.rs:35
 msgid "Key to move NW"
 msgstr "Ipar-mendebalderantz mugitzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:41
+#: data/org.gnome.Robots.gschema.xml:36
 msgid "The key used to move north-west."
 msgstr "Erabilitako tekla ipar-mendebaldera mugitzeko"
 
-#: data/org.gnome.Robots.gschema.xml:45 src/controls.vala:92
+#: data/org.gnome.Robots.gschema.xml:40 src/controls/controls.rs:36
 msgid "Key to move N"
 msgstr "Iparralderantz mugitzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:46
+#: data/org.gnome.Robots.gschema.xml:41
 msgid "The key used to move north."
 msgstr "Erabilitako tekla iparraldera mugitzeko"
 
-#: data/org.gnome.Robots.gschema.xml:50 src/controls.vala:93
+#: data/org.gnome.Robots.gschema.xml:45 src/controls/controls.rs:37
 msgid "Key to move NE"
 msgstr "Ipar-ekialderantz mugitzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:51
+#: data/org.gnome.Robots.gschema.xml:46
 msgid "The key used to move north-east."
 msgstr "Erabilitako tekla ipar-ekialdera mugitzeko"
 
-#: data/org.gnome.Robots.gschema.xml:56 src/controls.vala:94
+#: data/org.gnome.Robots.gschema.xml:50 src/controls/controls.rs:38
 msgid "Key to move W"
 msgstr "Mendebalderantz mugitzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:57
+#: data/org.gnome.Robots.gschema.xml:51
 msgid "The key used to move west."
 msgstr "Erabilitako tekla mendebaldera mugitzeko"
 
-#: data/org.gnome.Robots.gschema.xml:61 src/controls.vala:95
+#: data/org.gnome.Robots.gschema.xml:55 src/controls/controls.rs:39
 msgid "Key to hold"
 msgstr "Gelditzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:62
+#: data/org.gnome.Robots.gschema.xml:56
 msgid "The key used to hold still."
 msgstr "Erabilitako tekla geldik egoteko."
 
-#: data/org.gnome.Robots.gschema.xml:66 src/controls.vala:96
+#: data/org.gnome.Robots.gschema.xml:60 src/controls/controls.rs:40
 msgid "Key to move E"
 msgstr "Ekialderantz mugitzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:67
+#: data/org.gnome.Robots.gschema.xml:61
 msgid "The key used to move east."
 msgstr "Erabilitako tekla ekialdera mugitzeko"
 
-#: data/org.gnome.Robots.gschema.xml:71 src/controls.vala:97
+#: data/org.gnome.Robots.gschema.xml:65 src/controls/controls.rs:41
 msgid "Key to move SW"
 msgstr "Hego-mendebalderantz mugitzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:72
+#: data/org.gnome.Robots.gschema.xml:66
 msgid "The key used to move south-west."
 msgstr "Erabilitako tekla hego-mendebaldera mugitzeko"
 
-#: data/org.gnome.Robots.gschema.xml:76 src/controls.vala:98
+#: data/org.gnome.Robots.gschema.xml:70 src/controls/controls.rs:42
 msgid "Key to move S"
 msgstr "Hegoalderantz mugitzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:77
+#: data/org.gnome.Robots.gschema.xml:71
 msgid "The key used to move south."
 msgstr "Erabilitako tekla hegoaldera mugitzeko"
 
-#: data/org.gnome.Robots.gschema.xml:81 src/controls.vala:99
+#: data/org.gnome.Robots.gschema.xml:75 src/controls/controls.rs:43
 msgid "Key to move SE"
 msgstr "Hego-ekialderantz mugitzeko tekla"
 
-#: data/org.gnome.Robots.gschema.xml:82
+#: data/org.gnome.Robots.gschema.xml:76
 msgid "The key used to move south-east."
 msgstr "Erabilitako tekla hego-ekialdera mugitzeko"
 
-#: data/org.gnome.Robots.gschema.xml:86
+#: data/org.gnome.Robots.gschema.xml:80
 msgid "Width of the window in pixels"
 msgstr "Leihoaren zabalera (pixeletan)"
 
-#: data/org.gnome.Robots.gschema.xml:90
+#: data/org.gnome.Robots.gschema.xml:84
 msgid "Height of the window in pixels"
 msgstr "Leihoaren altuera (pixeletan)"
 
-#: data/org.gnome.Robots.gschema.xml:94
+#: data/org.gnome.Robots.gschema.xml:88
 msgid "true if the window is maximized"
 msgstr "egia leihoa maximizatuta badago"
 
-#: src/application.vala:63
-msgid ""
-"The program Robots was unable to find any valid game configuration files. "
-"Please check that the program is installed correctly."
-msgstr "Robotak programak ezin izan du jokoaren konfigurazio-fitxategi baliozkorik aurkitu. Begiratu programa ondo instalatuta dagoen."
+#: src/application.rs:146
+msgid "New Game"
+msgstr "Joko berria"
 
-#: src/application.vala:101
+#: src/application.rs:148
 msgid "Are you sure you want to discard the current game?"
 msgstr "Ziur zaude uneko jokoa baztertzea nahi duzula?"
 
-#: src/application.vala:103
+#: src/application.rs:152
 msgid "Keep _Playing"
 msgstr "Jarraitu _jokatzen"
 
-#: src/application.vala:157
+#: src/application.rs:153 src/window.rs:201
+msgid "_New Game"
+msgstr "_Joko berria"
+
+#: src/application.rs:200
 msgid "Based on classic BSD Robots"
 msgstr "BSD robot klasikoan oinarritua"
 
-#: src/application.vala:161
+#: src/application.rs:212
 msgid "translator-credits"
 msgstr "translator-credits"
 
-#: src/game-area.vala:356
+#: src/controls/controls.rs:31 src/properties_dialog.rs:62
+msgid "Keyboard"
+msgstr "Teklatua"
+
+#: src/controls/controls.rs:56
+msgid "_Restore Defaults"
+msgstr "Itzuli _lehenespenetara"
+
+#: src/controls/editor.rs:148
+msgid "New accelerator…"
+msgstr "Bizkortzaile berria…"
+
+#: src/controls/editor.rs:155
+msgid "Disabled"
+msgstr "Desgaituta"
+
+#: src/game_area.rs:486
 msgid ""
 "Congratulations, You Have Defeated the Robots!! \n"
 "But Can You do it Again?"
 msgstr "Zorionak. Robotak garaitu dituzu!! \n"
 "Robotak berriro menderatzeko gauza zara?"
 
-#: src/game-area.vala:360
+#: src/game_area.rs:491
 msgid "There are no teleport locations left!!"
 msgstr "Ez dago aldentzeko leku gehiago!!"
 
-#: src/properties-dialog.vala:68
-msgid "Preferences"
-msgstr "Hobespenak"
-
-#: src/properties-dialog.vala:84
-msgid "Game Type"
-msgstr "Joko mota"
-
-#: src/properties-dialog.vala:95
-msgid "_Use safe moves"
-msgstr "_Erabili mugimendu seguruak"
-
-#: src/properties-dialog.vala:97
-msgid "Prevent accidental moves that result in getting killed."
-msgstr "Heriotzara eramaten duten ezusteko mugimenduak saihesten ditu."
-
-#: src/properties-dialog.vala:100
-msgid "U_se super safe moves"
-msgstr "Erabili mugimendu seguru-seguruak"
-
-#: src/properties-dialog.vala:102
-msgid "Prevents all moves that result in getting killed."
-msgstr "Heriotzara eramaten duten mugimendu guztiak saihesten ditu."
-
-#: src/properties-dialog.vala:114
-msgid "_Enable sounds"
-msgstr "_Gaitu soinuak"
-
-#: src/properties-dialog.vala:119
-msgid "Play sounds for events like winning a level and dying."
-msgstr "Maila bat irabaztean edo hiltzean hotsak erreproduzitzen ditu."
-
-#: src/properties-dialog.vala:122
-msgid "Game"
-msgstr "Jokoa"
-
-#: src/properties-dialog.vala:128
-msgid "_Image theme:"
-msgstr "_Irudiaren gaia:"
-
-#: src/properties-dialog.vala:138
-msgid "_Background color:"
-msgstr "Atzeko pla_noaren kolorea:"
-
-#: src/properties-dialog.vala:148
-msgid "Appearance"
-msgstr "Itxura"
-
-#: src/properties-dialog.vala:162
-msgid "_Restore Defaults"
-msgstr "Itzuli _lehenespenetara"
-
-#: src/properties-dialog.vala:166
-msgid "Keyboard"
-msgstr "Teklatua"
-
-#. Label on the scores dialog, next to map type dropdown
-#: src/scores.vala:28
-msgid "Game Type:"
-msgstr "Joko mota:"
-
-#: src/scores.vala:53
+#: src/game_config.rs:84 src/scores/scores.rs:70
 msgid "Classic robots"
 msgstr "Robot klasikoak"
 
-#: src/scores.vala:55
-msgid "Classic robots with safe moves"
-msgstr "Robot klasikoak eta mugimendu seguruak"
-
-#: src/scores.vala:57
-msgid "Classic robots with super-safe moves"
-msgstr "Robot klasikoak eta mugimendu seguru-seguruak"
-
-#: src/scores.vala:59
-msgid "Nightmare"
-msgstr "Amesgaiztoa"
-
-#: src/scores.vala:61
-msgid "Nightmare with safe moves"
-msgstr "Amesgaiztoa eta mugimendu seguruak"
-
-#: src/scores.vala:63
-msgid "Nightmare with super-safe moves"
-msgstr "Amesgaiztoa eta mugimendu seguru-seguruak"
-
-#: src/scores.vala:65
-msgid "Robots2"
-msgstr "Robotak2"
-
-#: src/scores.vala:67
-msgid "Robots2 with safe moves"
-msgstr "Robotak2 eta mugimendu seguruak"
-
-#: src/scores.vala:69
-msgid "Robots2 with super-safe moves"
-msgstr "Robotak2 eta mugimendu seguru-seguruak"
-
-#: src/scores.vala:71
-msgid "Robots2 easy"
-msgstr "Robotak2 erraza"
-
-#: src/scores.vala:73
-msgid "Robots2 easy with safe moves"
-msgstr "Robotak2 erraza eta mugimendu seguruak"
-
-#: src/scores.vala:75
-msgid "Robots2 easy with super-safe moves"
-msgstr "Robotak2 erraza eta mugimendu seguru-seguruak"
-
-#: src/scores.vala:77
+#: src/game_config.rs:109 src/scores/scores.rs:89
 msgid "Robots with safe teleport"
 msgstr "Robotak eta aldentze segurua"
 
-#: src/scores.vala:79
+#: src/game_config.rs:123 src/scores/scores.rs:80
+msgid "Robots2"
+msgstr "Robotak2"
+
+#: src/game_config.rs:154 src/scores/scores.rs:83
+msgid "Robots2 easy"
+msgstr "Robotak2 erraza"
+
+#: src/game_config.rs:167 src/scores/scores.rs:75
+msgid "Nightmare"
+msgstr "Amesgaiztoa"
+
+#: src/properties_dialog.rs:42
+msgid "Game"
+msgstr "Jokoa"
+
+#: src/properties_dialog.rs:51
+msgid "Appearance"
+msgstr "Itxura"
+
+#: src/properties_dialog.rs:94
+msgid "_Use safe moves"
+msgstr "_Erabili mugimendu seguruak"
+
+#: src/properties_dialog.rs:97
+msgid "Prevent accidental moves that result in getting killed."
+msgstr "Heriotzara eramaten duten ezusteko mugimenduak saihesten ditu."
+
+#: src/properties_dialog.rs:104
+msgid "U_se super safe moves"
+msgstr "Erabili mugimendu seguru-seguruak"
+
+#: src/properties_dialog.rs:106
+msgid "Prevents all moves that result in getting killed."
+msgstr "Heriotzara eramaten duten mugimendu guztiak saihesten ditu."
+
+#: src/properties_dialog.rs:135
+msgid "_Enable sounds"
+msgstr "_Gaitu soinuak"
+
+#: src/properties_dialog.rs:138
+msgid "Play sounds for events like winning a level and dying."
+msgstr "Maila bat irabaztean edo hiltzean hotsak erreproduzitzen ditu."
+
+#: src/properties_dialog.rs:165
+msgid "Game Type"
+msgstr "Joko mota"
+
+#: src/properties_dialog.rs:185
+msgid "_Image theme:"
+msgstr "_Irudiaren gaia:"
+
+#: src/properties_dialog.rs:225
+msgid "_Background color:"
+msgstr "Atzeko pla_noaren kolorea:"
+
+#: src/scores/category_bar.rs:34
+msgid "Game Type:"
+msgstr "Joko mota:"
+
+#: src/scores/grid.rs:35
+msgid "Rank"
+msgstr "Maila"
+
+#: src/scores/grid.rs:36
+msgid "Score"
+msgstr "Puntuazioa"
+
+#: src/scores/grid.rs:37
+msgid "Player"
+msgstr "Jokalaria"
+
+#: src/scores/new_score_dialog.rs:43
+msgid "Congratulations!"
+msgstr "Zorionak!"
+
+#: src/scores/new_score_dialog.rs:65
+msgid "_Done"
+msgstr "_Eginda"
+
+#: src/scores/new_score_dialog.rs:92
+msgid "Your score is the best!"
+msgstr "Zure puntuazioa onena da!"
+
+#: src/scores/new_score_dialog.rs:94
+msgid "Your score has made the top ten."
+msgstr "Zure puntuazioa hamar onenen artean dago."
+
+#: src/scores/no_scores.rs:45
+msgid "No scores yet"
+msgstr "Puntuaziorik ez oraindik"
+
+#: src/scores/no_scores.rs:53
+msgid "Play some games and your scores will show up here."
+msgstr "Jokatu joko batzuk eta zure puntuazioak hemen agertuko dira."
+
+#: src/scores/scores_dialog.rs:45
+msgid "High Scores"
+msgstr "Puntuaziorik onenak"
+
+#: src/scores/scores.rs:71
+msgid "Classic robots with safe moves"
+msgstr "Robot klasikoak eta mugimendu seguruak"
+
+#: src/scores/scores.rs:73
+msgid "Classic robots with super-safe moves"
+msgstr "Robot klasikoak eta mugimendu seguru-seguruak"
+
+#: src/scores/scores.rs:76
+msgid "Nightmare with safe moves"
+msgstr "Amesgaiztoa eta mugimendu seguruak"
+
+#: src/scores/scores.rs:78
+msgid "Nightmare with super-safe moves"
+msgstr "Amesgaiztoa eta mugimendu seguru-seguruak"
+
+#: src/scores/scores.rs:81
+msgid "Robots2 with safe moves"
+msgstr "Robotak2 eta mugimendu seguruak"
+
+#: src/scores/scores.rs:82
+msgid "Robots2 with super-safe moves"
+msgstr "Robotak2 eta mugimendu seguru-seguruak"
+
+#: src/scores/scores.rs:84
+msgid "Robots2 easy with safe moves"
+msgstr "Robotak2 erraza eta mugimendu seguruak"
+
+#: src/scores/scores.rs:86
+msgid "Robots2 easy with super-safe moves"
+msgstr "Robotak2 erraza eta mugimendu seguru-seguruak"
+
+#: src/scores/scores.rs:92
 msgid "Robots with safe teleport with safe moves"
 msgstr "Robotak, aldentze segurua eta mugimendu seguruak"
 
-#: src/scores.vala:81
+#: src/scores/scores.rs:95
 msgid "Robots with safe teleport with super-safe moves"
 msgstr "Robotak, aldentze segurua eta mugimendu seguru-seguruak"
 
-#: src/window.vala:113
+#: src/window.rs:111
 msgid "Teleport _Randomly"
 msgstr "Aldendu _ausaz"
 
-#: src/window.vala:138
+#: src/window.rs:132
+msgid "Teleport _Safely"
+msgstr "Aldendu modu _seguruan"
+
+#: src/window.rs:148
 msgid "_Wait for Robots"
 msgstr "_Itxaron robotei"
 
-#: src/window.vala:154
-#, c-format
-msgid "Level: %d\tScore: %d"
-msgstr "Maila: %d\tPuntuazioa: %d"
+#: src/window.rs:205
+msgid "_Scores"
+msgstr "_Puntuazioak"
 
-#. Second line of safe teleports button label. %d is the number of teleports remaining.
-#: src/window.vala:157
-#, c-format
+#: src/window.rs:213
+msgid "_Preferences"
+msgstr "_Hobespenak"
+
+#: src/window.rs:217
+msgid "_Help"
+msgstr "_Laguntza"
+
+#: src/window.rs:221
+msgid "_About Robots"
+msgstr "Robots aplikazioari _buruz"
+
+#: src/window.rs:268
+#, rust-format
+msgid "Level: {level}\tScore: {score}"
+msgstr "Maila: {level}\tPuntuazioa: {score}"
+
+#: src/window.rs:274
 msgid "(Remaining: %d)"
 msgstr "(falta: %d)"
 
-#. First line of safe teleports button label.
-#: src/window.vala:159
-msgid "Teleport _Safely"
-msgstr "Aldendu modu _seguruan"
+#~ msgid "Show toolbar"
+#~ msgstr "Erakutsi tresna-barra"
+
+#~ msgid "Show toolbar. A standard option for toolbars."
+#~ msgstr "Erakutsi tresna-barra. Tresna-barren aukera estandarra."
+
+#~ msgid ""
+#~ "The program Robots was unable to find any valid game configuration files. "
+#~ "Please check that the program is installed correctly."
+#~ msgstr ""
+#~ "Robotak programak ezin izan du jokoaren konfigurazio-fitxategi "
+#~ "baliozkorik aurkitu. Begiratu programa ondo instalatuta dagoen."
+
+#~ msgid "Preferences"
+#~ msgstr "Hobespenak"
 
 #~ msgid "GNOME Robots"
 #~ msgstr "GNOME Robotak"

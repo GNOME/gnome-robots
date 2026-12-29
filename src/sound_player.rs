@@ -17,7 +17,7 @@
  * For more details see the file COPYING.
  */
 
-use crate::config::SOUND_DIRECTORY;
+use crate::config::package_data_dir;
 use gtk::{gdk, prelude::*};
 use std::path::Path;
 
@@ -41,7 +41,7 @@ pub struct SoundPlayer {
 
 impl SoundPlayer {
     pub fn new() -> Self {
-        let path = Path::new(SOUND_DIRECTORY);
+        let path = Path::new(package_data_dir()).join("sounds");
         Self {
             victory: gtk::MediaFile::for_filename(path.join("victory.ogg")),
             die: gtk::MediaFile::for_filename(path.join("die.ogg")),

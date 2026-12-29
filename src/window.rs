@@ -172,7 +172,7 @@ glib::wrapper! {
 
 impl RobotsWindow {
     pub fn new(
-        application: &impl IsA<gtk::Application>,
+        application: &gtk::Application,
         settings: &gio::Settings,
         game_configs: GameConfigs,
         assets: &Rc<dyn Assets>,
@@ -180,6 +180,13 @@ impl RobotsWindow {
         let this: Self = glib::Object::builder()
             .property("application", application)
             .build();
+
+        if application
+            .application_id()
+            .is_some_and(|app_id| app_id.ends_with(".Devel"))
+        {
+            this.add_css_class("devel");
+        }
 
         remember_window_size(this.upcast_ref(), settings);
         this.imp().settings.set(settings.clone()).ok().unwrap();

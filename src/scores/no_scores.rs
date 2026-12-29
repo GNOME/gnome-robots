@@ -17,6 +17,7 @@
  * For more details see the file COPYING.
  */
 
+use crate::config::application_id;
 use gettextrs::gettext;
 use gtk::prelude::*;
 
@@ -33,7 +34,7 @@ pub fn no_scores() -> gtk::Widget {
     vbox.add_css_class("dim-label");
 
     let image = gtk::Image::builder()
-        .icon_name("org.gnome.Robots-symbolic")
+        .icon_name(format!("{}-symbolic", application_id()))
         .pixel_size(64)
         .opacity(0.2)
         .build();

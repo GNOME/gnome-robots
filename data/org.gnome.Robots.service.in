@@ -1,3 +1,3 @@
 [D-BUS Service]
-Name=org.gnome.Robots
-Exec=@bindir@/gnome-robots --gapplication-service
+Name=@APPLICATION_ID@
+Exec=@BINDIR@/gnome-robots --gapplication-service

@@ -1,10 +1,6 @@
 option(
-    'profile',
-    type: 'combo',
-    choices: [
-        'debug',
-        'release',
-    ],
-    value: 'debug',
-    description: 'The build profile: "debug" or "release".'
+    'devel',
+    type: 'boolean',
+    value: false,
+    description: 'Set to true for a development build',
 )

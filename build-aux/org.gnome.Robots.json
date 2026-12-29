@@ -1,48 +1,35 @@
 {
     "app-id" : "org.gnome.Robots",
     "runtime" : "org.gnome.Platform",
-    "runtime-version" : "master",
+    "runtime-version" : "51",
     "sdk" : "org.gnome.Sdk",
     "sdk-extensions" : [
         "org.freedesktop.Sdk.Extension.rust-stable"
     ],
     "command" : "gnome-robots",
-    "tags" : [
-        "nightly"
-    ],
-    "desktop-file-name-prefix" : "(Nightly) ",
     "finish-args" : [
         "--share=ipc",
-        "--socket=x11",
+        "--socket=fallback-x11",
         "--socket=wayland",
         "--device=dri",
         "--socket=pulseaudio",
-        "--filesystem=xdg-run/dconf",
-        "--filesystem=~/.config/dconf:ro",
-        "--talk-name=ca.desrt.dconf",
-        "--env=DCONF_USER_CONFIG_DIR=.config/dconf",
+        "--metadata=X-DConf=migrate-path=/org/gnome/Robots/",
         "--env=RUST_BACKTRACE=1"
-    ],
-    "cleanup" : [
-        "/include",
-        "/man",
-        "/share/aclocal",
-        "/share/doc",
-        "/share/gdm",
-        "/share/gnome",
-        "/share/gtk-doc",
-        "/share/pkgconfig",
-        "*.la",
-        "*.a"
     ],
     "modules" : [
         {
             "name" : "gnome-robots",
             "buildsystem" : "meson",
+            "config-opts" : [
+                "--buildtype=release",
+                "-Dprofile=release"
+            ],
             "sources" : [
                 {
                     "type" : "git",
-                    "url" : "https://gitlab.gnome.org/GNOME/gnome-robots.git"
+                    "url" : "https://gitlab.gnome.org/GNOME/gnome-robots.git",
+                    "tag": "50.0",
+                    "commit": "7d1d33b3854bc99bffe0ba984ed6a3861cca7577"
                 }
             ]
         }

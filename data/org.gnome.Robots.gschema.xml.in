@@ -1,5 +1,5 @@
 <schemalist>
-  <schema id="org.gnome.Robots" path="/org/gnome/Robots/" gettext-domain="gnome-robots">
+  <schema id="@APPLICATION_ID@" path="/@APPLICATION_ID_PATH@/" gettext-domain="gnome-robots">
     <key name="theme" type="s">
       <default>"robots.svg"</default>
       <summary>Robot image theme</summary>

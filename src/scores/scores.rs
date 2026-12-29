@@ -20,7 +20,7 @@
 use super::ROWS_TO_DISPLAY;
 use super::new_score_dialog::new_score_dialog;
 use super::scores_dialog::scores_dialog;
-use crate::config::PACKAGE;
+use crate::config::package;
 use crate::game::MoveSafety;
 use crate::utils::{list_directory, now};
 use gettextrs::gettext;
@@ -208,7 +208,7 @@ impl Scores {
 }
 
 fn scores_dir() -> PathBuf {
-    glib::user_data_dir().join(PACKAGE).join("scores")
+    glib::user_data_dir().join(package()).join("scores")
 }
 
 pub fn show_scores(category: Option<&Category>, parent_window: &impl IsA<gtk::Window>) {

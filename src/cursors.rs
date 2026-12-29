@@ -17,7 +17,7 @@
  * For more details see the file COPYING.
  */
 
-use crate::config::DATA_DIRECTORY;
+use crate::config::package_data_dir;
 use gtk::gdk;
 use std::path::Path;
 
@@ -36,7 +36,7 @@ pub fn make_cursors() -> Vec<gdk::Cursor> {
 }
 
 fn make_cursor(filename: &str, hsx: i32, hsy: i32) -> gdk::Cursor {
-    let path = Path::new(DATA_DIRECTORY).join("cursors").join(filename);
+    let path = Path::new(package_data_dir()).join("cursors").join(filename);
     let texture = gdk::Texture::from_filename(path).unwrap();
     gdk::Cursor::from_texture(&texture, hsx, hsy, None)
 }

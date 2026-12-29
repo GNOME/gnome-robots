@@ -1,0 +1,54 @@
+{
+    "app-id" : "org.gnome.Robots.Devel",
+    "runtime" : "org.gnome.Platform",
+    "runtime-version" : "master",
+    "sdk" : "org.gnome.Sdk",
+    "sdk-extensions" : [
+        "org.freedesktop.Sdk.Extension.rust-stable"
+    ],
+    "command" : "gnome-robots",
+    "tags" : [
+        "nightly"
+    ],
+    "desktop-file-name-prefix" : "(Nightly) ",
+    "finish-args" : [
+        "--share=ipc",
+        "--socket=fallback-x11",
+        "--socket=wayland",
+        "--device=dri",
+        "--socket=pulseaudio",
+        "--metadata=X-DConf=migrate-path=/org/gnome/Robots/Devel/",
+        "--env=RUST_BACKTRACE=1"
+    ],
+    "modules" : [
+        {
+            "name" : "gnome-robots",
+            "buildsystem" : "meson",
+            "sources" : [
+                {
+                    "type" : "dir",
+                    "path" : "..",
+                    "skip" : [
+                        "_flatpak"
+                    ]
+                }
+            ],
+            "config-opts" : [
+                "-Ddevel=true"
+            ]
+        }
+    ],
+    "build-options" : {
+        "append-path" : "/usr/lib/sdk/rust-stable/bin",
+        "env" : {
+            "CARGO_HOME" : "/run/build/rust-flatpak/cargo"
+        },
+        "build-args" : [
+            "--share=network"
+        ],
+        "test-args" : [
+            "--socket=x11",
+            "--share=network"
+        ]
+    }
+}

@@ -1,19 +1,7 @@
-config_rs = configure_file(
-    input: 'config.rs.in',
-    output: 'config.rs',
-    configuration: config_rs
-)
-run_command(
-    'cp',
-    meson.project_build_root() / 'src' / 'config.rs',
-    meson.project_source_root() / 'src' / 'config.rs',
-    check: true
-)
-
 cargo_options = [ '--manifest-path', meson.project_source_root() / 'Cargo.toml' ]
 cargo_options += [ '--target-dir', meson.project_build_root() / 'src' ]
 
-if profile == 'debug'
+if get_option('debug')
     rust_target = 'debug'
     message('Building in debug mode')
 else
@@ -22,20 +10,16 @@ else
     message('Building in release mode')
 endif
 
-cargo_env = [ 'CARGO_HOME=' + meson.project_build_root() / 'cargo-home' ]
-
 robots = custom_target(
     'cargo-build',
     build_by_default: true,
     build_always_stale: true,
-    input: [config_rs],
     output: meson.project_name(),
     console: true,
+    env: env,
     install: true,
-    install_dir: bindir,
+    install_dir: get_option('bindir'),
     command: [
-        'env',
-        cargo_env,
         cargo, 'build', cargo_options,
         '&&',
         'cp', 'src' / rust_target / meson.project_name(), '@OUTPUT@',
@@ -44,7 +28,7 @@ robots = custom_target(
 
 test(
     'cargo-test', cargo,
-    env: cargo_env,
+    env: env,
     args: ['test', '--no-fail-fast'] + cargo_options,
     depends: [robots],
     timeout: 180

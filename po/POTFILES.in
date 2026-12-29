@@ -2,7 +2,7 @@
 # Please keep this file in alphabetical order.
 data/org.gnome.Robots.desktop.in
 data/org.gnome.Robots.metainfo.xml.in
-data/org.gnome.Robots.gschema.xml
+data/org.gnome.Robots.gschema.xml.in
 src/application.rs
 src/controls/controls.rs
 src/controls/editor.rs

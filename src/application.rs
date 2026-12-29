@@ -17,7 +17,7 @@
  * For more details see the file COPYING.
  */
 
-use crate::config::VERSION;
+use crate::config::{application_id, version};
 use adw::{prelude::*, subclass::prelude::*};
 use gettextrs::gettext;
 use gtk::{gdk, gio, glib};
@@ -27,7 +27,7 @@ mod imp {
     use super::*;
     use crate::{
         assets::{Assets, DirectoryAssets},
-        config::DATA_DIRECTORY,
+        config::package_data_dir,
         game_config::GameConfigs,
         properties_dialog::show_preferences,
         window::RobotsWindow,
@@ -48,7 +48,7 @@ mod imp {
 
         fn new() -> Self {
             Self {
-                settings: gio::Settings::new("org.gnome.Robots"),
+                settings: gio::Settings::new(application_id()),
                 game_configs: GameConfigs::new(),
                 assets: Default::default(),
             }
@@ -63,13 +63,13 @@ mod imp {
 
             if let Some(display) = gdk::Display::default() {
                 gtk::IconTheme::for_display(&display)
-                    .add_search_path(Path::new(DATA_DIRECTORY).join("icons"));
+                    .add_search_path(Path::new(package_data_dir()).join("icons"));
             } else {
                 eprintln!("No default display found");
             }
 
             glib::set_application_name(&gettext("Robots"));
-            gtk::Window::set_default_icon_name("org.gnome.Robots");
+            gtk::Window::set_default_icon_name(application_id());
 
             self.obj().add_action_entries([
                 gio::ActionEntry::builder("new-game")
@@ -98,7 +98,7 @@ mod imp {
             self.obj()
                 .set_accels_for_action("app.quit", &["<Primary>q"]);
 
-            match DirectoryAssets::from_directory(Path::new(DATA_DIRECTORY)) {
+            match DirectoryAssets::from_directory(Path::new(package_data_dir())) {
                 Ok(assets) => {
                     self.assets.set(Rc::new(assets)).ok().unwrap();
                 }
@@ -118,7 +118,7 @@ mod imp {
             }
 
             match RobotsWindow::new(
-                &*self.obj(),
+                self.obj().upcast_ref(),
                 &self.settings,
                 self.game_configs.clone(),
                 self.assets.get().unwrap(),
@@ -192,9 +192,9 @@ mod imp {
 
         fn about_cb(&self) {
             adw::AboutDialog::builder()
-                .application_icon("org.gnome.Robots")
+                .application_icon(application_id())
                 .application_name(gettext("Robots"))
-                .version(VERSION)
+                .version(version())
                 .copyright("Copyright © 1998–2008 Mark Rae\nCopyright © 2014–2016 Michael Catanzaro\nCopyright © 2020-2025 Andrey Kutejko")
                 .license_type(gtk::License::Gpl30)
                 .comments(gettext("Based on classic BSD Robots"))
@@ -226,7 +226,7 @@ glib::wrapper! {
 impl Default for RobotsApplication {
     fn default() -> Self {
         glib::Object::builder()
-            .property("application-id", "org.gnome.Robots")
+            .property("application-id", application_id())
             .property("flags", gio::ApplicationFlags::default())
             .build()
     }

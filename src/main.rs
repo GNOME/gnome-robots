@@ -18,7 +18,7 @@
  */
 
 use application::RobotsApplication;
-use config::{GETTEXT_PACKAGE, LOCALEDIR};
+use config::{gettext_package, locale_dir};
 use gtk::prelude::*;
 use std::error::Error;
 use std::process::Termination;
@@ -51,9 +51,9 @@ fn main() -> Result<impl Termination, Box<dyn Error>> {
     unsafe {
         gettextrs::setlocale(gettextrs::LocaleCategory::LcAll, "");
     }
-    gettextrs::bindtextdomain(GETTEXT_PACKAGE, LOCALEDIR)?;
-    gettextrs::bind_textdomain_codeset(GETTEXT_PACKAGE, "UTF-8")?;
-    gettextrs::textdomain(GETTEXT_PACKAGE)?;
+    gettextrs::bindtextdomain(gettext_package(), locale_dir())?;
+    gettextrs::bind_textdomain_codeset(gettext_package(), "UTF-8")?;
+    gettextrs::textdomain(gettext_package())?;
 
     let app = RobotsApplication::default();
     Ok(app.run())

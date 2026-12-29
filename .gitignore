@@ -1,9 +1,5 @@
-_build/
-
-/.flatpak-builder
-/_flatpak_build
-/repo
-*.flatpak
+/_flatpak
+/.flatpak
+/*.flatpak
 /target
-
-/src/config.rs
+/install
